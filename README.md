@@ -58,7 +58,7 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2                # clones your repo
+      - uses: actions/checkout@v6                # clones your repo
           
       - uses: joblo2213/aoc-badges-action@v3
         with:
@@ -74,7 +74,7 @@ jobs:
 #         starsRegex: '(?<=https:\/\/img\.shields\.io\/badge\/stars%20⭐-)[0-9]+(?=-yellow)'             # Regular expression that finds the content of the stars badge in your file.
 #         daysCompletedRegex: '(?<=https:\/\/img\.shields\.io\/badge\/days%20completed-)[0-9]+(?=-red)'  # Regular expression that finds the content of the days completed badge iun your file.
 
-      - uses: stefanzweifel/git-auto-commit-action@v4     # Step that pushes these local changes back to your github repo
+      - uses: stefanzweifel/git-auto-commit-action@v7     # Step that pushes these local changes back to your github repo
         with:
           commit_message: Update badges
           file_pattern: README.md
